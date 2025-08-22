@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+nav {
+  background-color: #6baa6b;
+  padding: 1rem;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 2rem;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+h2 {
+  color: #6baa6b;
+  text-align: center;
+  margin: 20px 0;
+  text-decoration: underline;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  border: 2px solid #9e8bf1;
+  border-radius: 5px;
+  width: 18rem;
+  overflow: hidden;
+  margin: 20px;
+}
+.card .card-img {
+  width: 100%;
+  height: 250px;
+  object-fit: fill;
+}
+.card .card-body {
+  padding: 15px;
+}
+.card .card-body .card-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+  text-align: center;
+}
+.card .card-body .card-text {
+  margin-bottom: 1rem;
+  color: #333;
+}
+.card .card-body .price {
+  color: #6baa6b;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+.card .card-body .btn, .card .card-body .btn-primary {
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.card .card-body .btn:hover, .card .card-body .btn-primary:hover {
+  background-color: rgb(139.3948497854, 188.6051502146, 139.3948497854);
+}
+.card .card-body .btn-primary {
+  background-color: rgb(29, 49, 238);
+}
+
+/*# sourceMappingURL=main.css.map */
