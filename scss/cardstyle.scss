@@ -1,0 +1,76 @@
+@import 'base.scss';
+
+
+h2 {
+    color: $primary-color;
+    text-align: center;
+    margin: 20px 0;
+    text-decoration: underline;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  border: 2px solid #9e8bf1;
+  border-radius: 5px;
+  width: 18rem;
+  overflow: hidden;
+  margin:20px;
+
+      .card-img {
+        width: 100%;
+        height: 250px;
+        object-fit: fill;
+      }
+
+      .card-body {
+        padding: 15px;
+
+          .card-title {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: $text-color;
+            text-align: center;
+          }
+
+          .card-text {
+            margin-bottom: 1rem;
+            color: $text-color;
+          }
+
+          .price {
+            color: $primary-color;
+            font-weight: bold;
+            margin-top: 0.5rem;
+          }
+
+        .btn {
+          border: none;
+          color: white;
+          padding: 10px 20px;
+          text-align: center;
+          text-decoration: none;
+          display: inline-block;
+          font-size: 16px;
+          margin: 4px 2px;
+          cursor: pointer;
+          border-radius: 5px;
+
+          &:hover {
+            background-color: lighten($primary-color, 10%);
+          }
+
+          
+        }
+        .btn-primary {
+            @extend .btn;
+            background-color: $btn-primary-color;
+          }
+      }
+    }
+    
+  
+  
